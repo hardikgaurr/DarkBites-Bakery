@@ -1,0 +1,37 @@
+# Dependencies (downloaded by pnpm, never committed)
+node_modules/
+
+# Build output
+dist/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+
+# Generated code (recreated automatically on install)
+apps/api/src/generated/
+
+# Environment files hold secrets (passwords, API keys). Only the examples are committed.
+.env
+.env.*
+!.env.example
+!.env.test.example
+
+# Private keys and local database dumps
+*.pem
+*.key
+*.dump
+backups/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
