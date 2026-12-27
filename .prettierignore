@@ -1,0 +1,11 @@
+# Generated or managed by tools: never reformat
+pnpm-lock.yaml
+apps/api/src/generated/
+apps/api/openapi.json
+packages/api-client/src/schema.d.ts
+
+# Build and test output
+dist/
+.next/
+out/
+coverage/
