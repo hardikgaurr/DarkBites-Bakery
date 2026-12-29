@@ -15,6 +15,7 @@ export default defineConfig(
     '**/coverage/',
     'apps/api/src/generated/',
     'packages/api-client/src/schema.d.ts',
+    '.github/modernize/',
   ]),
 
   // 2. Rules for every JavaScript and TypeScript file

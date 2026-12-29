@@ -9,3 +9,6 @@ dist/
 .next/
 out/
 coverage/
+
+# Files written by editor extensions and AI tools (not project code)
+.github/modernize/
